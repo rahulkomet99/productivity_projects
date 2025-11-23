@@ -1,0 +1,37 @@
+# Environment variables
+.env
+.env.local
+
+# Documentation (optional - you may want to commit this)
+docs/
+# Ignore all markdown files except documentation
+*.md
+!README.md
+!QUICKSTART.md
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+env/
+ENV/
+.venv
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
+

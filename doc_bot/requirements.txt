@@ -1,0 +1,15 @@
+Flask==3.0.0
+PyGithub==1.59.1
+python-dotenv==1.0.0
+requests==2.31.0
+
+# AI Provider libraries (install as needed)
+# OpenAI
+openai>=1.0.0
+
+# Anthropic (optional)
+# anthropic>=0.18.0
+
+# Groq (optional)
+# groq>=0.4.0
+
